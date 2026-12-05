@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfólio de Luan Abraão Andrade Costa. Desenvolvimento de sistemas, análise de dados e melhoria de processos em Salvador, BA.">
+<title>Luan Abraão | Portfólio de TI</title>
+<style>
+:root{color-scheme:dark;--bg:#101722;--panel:#192433;--ink:#f3f6f9;--muted:#b9c7d8;--mint:#98f4c5;--line:#344457}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--mint)}a:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:4px}.wrap{width:min(1100px,calc(100% - 2.5rem));margin:auto}
+header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;padding:1.15rem 0}nav a{text-decoration:none}nav a:first-child{font-weight:800;color:var(--ink)}nav div{display:flex;gap:1.2rem}.hero{padding:clamp(3.8rem,10vw,8rem) 0 4rem;background:radial-gradient(ellipse at 85% 0%,#234540 0,transparent 60%)}.meta{color:var(--mint);font-weight:650;font-size:.9rem}.hero h1{font-size:clamp(2.85rem,8vw,6.2rem);letter-spacing:-.07em;line-height:.98;margin:.35rem 0 1rem}.hero h2{font-size:clamp(1.35rem,4vw,2.35rem);letter-spacing:-.035em;margin:0}.hero p,.intro,p{color:var(--muted)}.hero p{max-width:62ch;margin:1rem 0 1.6rem}.action{display:inline-block;border-radius:.65rem;padding:.65rem 1rem;background:var(--mint);color:#10251c;font-weight:750;text-decoration:none}
+section{padding:2.75rem 0}section>h2{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.045em;margin:0 0 1.2rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.1rem,3vw,2rem)}.card h3{font-size:clamp(1.4rem,3vw,2rem);line-height:1.15;margin:.35rem 0}.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:2rem}.demo{background:var(--bg);border:1px solid var(--line);border-radius:.85rem;padding:1.25rem}.demo h4{margin:0;font-size:1.15rem}.demo p{margin:.25rem 0 .7rem}.demo label{display:block;margin:.5rem 0 .25rem}.demo input{width:100%;border:1px solid var(--line);border-radius:.45rem;padding:.55rem .65rem;background:#1d2b3c;color:var(--ink);font:inherit}.demo output{display:block;color:var(--mint);font-size:1.45rem;font-weight:800;margin-top:.65rem}.tags{display:flex;gap:.45rem;flex-wrap:wrap;list-style:none;padding:0;margin:1rem 0 0}.tags li{border:1px solid var(--line);border-radius:2rem;padding:.18rem .62rem;color:var(--muted);font-size:.875rem}.bio{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.bio h3{margin-top:0}.bio ul{padding-left:1.2rem}.bio li+li{margin-top:.5rem}footer{border-top:1px solid var(--line);padding:1.4rem 0;margin-top:2rem;color:var(--muted)}@media(max-width:720px){.grid,.feature,.bio{grid-template-columns:1fr}.feature,.bio{gap:1rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Navegação principal"><a href="#inicio">Luan Abraão</a><div><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></div></nav></header>
+<main id="inicio">
+<div class="hero"><div class="wrap"><span class="meta">Salvador, BA</span><h1>Luan Abraão</h1><h2>Desenvolvimento de sistemas e análise de dados</h2><p>Sou formado em Análise e Desenvolvimento de Sistemas e Engenharia de Produção. Desenvolvo soluções para rotinas comerciais e aplico análise de dados à melhoria de processos.</p><a class="action" href="#projetos">Explorar projetos</a></div></div>
+<section id="projetos" class="wrap" aria-labelledby="projetos-titulo">
+<h2 id="projetos-titulo">Projetos</h2>
+<div class="grid">
+<article class="card feature">
+<div><span class="meta">Desenvolvimento de sistemas</span><h3>Fidelix</h3><p>Criei um sistema de fidelidade e cashback para a Max Rações e Jardinagem. O Fidelix registra compras e resgates, controla a validade dos créditos e reúne campanhas e relatórios para a operação da loja.</p><p>O sistema roda em ambiente Windows, com banco SQLite, acesso pela rede local e backups.</p><ul class="tags" aria-label="Tecnologias e recursos"><li>SQLite</li><li>Windows</li><li>Relatórios</li><li>Backups</li></ul></div>
+<div class="demo"><h4>Simulação de cashback</h4><p>Exemplo com valores fictícios e taxa ilustrativa de 5%.</p><label for="compra">Valor pago em reais</label><input id="compra" type="number" min="0" step="0.01" value="150" inputmode="decimal"><output id="credito" for="compra" aria-live="polite">R$ 7,50</output></div>
+</article>
+<article class="card"><span class="meta">Desenvolvimento web</span><h3>Catálogo da Max Rações</h3><p>Projeto de catálogo para pet shop e jardinagem, com ofertas separadas por categoria e carrinho que organiza os itens antes do envio do pedido pelo WhatsApp.</p><ul class="tags" aria-label="Recursos"><li>Catálogo</li><li>Carrinho</li><li>WhatsApp</li></ul></article>
+<article class="card"><span class="meta">Análise de processos</span><h3>Estudo de Pareto no Casarão</h3><p>Meu trabalho de conclusão em Engenharia de Produção aplicou o princípio de Pareto ao Casarão da Construção para identificar prioridades de melhoria a partir dos dados da operação.</p><ul class="tags" aria-label="Métodos"><li>Pareto</li><li>Análise de dados</li><li>Melhoria de processos</li></ul></article>
+</div></section>
+<section id="formacao" class="wrap" aria-labelledby="formacao-titulo"><h2 id="formacao-titulo">Formação e competências</h2><div class="bio"><div class="card"><h3>Formação acadêmica</h3><ul><li><strong>Análise e Desenvolvimento de Sistemas</strong><br>UNIFACS · 2022–2025</li><li><strong>Engenharia de Produção</strong><br>Estácio FIB · 2016–2022</li><li><strong>Técnico em Logística</strong></li></ul></div><div class="card"><h3>Ferramentas e métodos</h3><ul class="tags" aria-label="Competências"><li>Excel avançado</li><li>Power BI</li><li>Python</li><li>HTML e CSS</li><li>JavaScript básico</li><li>Git básico</li><li>SAP</li><li>Lean Six Sigma</li></ul></div></div></section>
+<section id="contato" class="wrap"><h2>Contato</h2><p>Luan Abraão Andrade Costa</p><a class="action" href="https://www.linkedin.com/in/luanabraao/">Ver perfil no LinkedIn</a></section>
+</main>
+<footer><div class="wrap">Luan Abraão Andrade Costa · Salvador, BA</div></footer>
+<script>
+const purchase = document.querySelector("#compra");
+const credit = document.querySelector("#credito");
+const currency = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+purchase.addEventListener("input", () => {
+  const value = purchase.valueAsNumber;
+  credit.textContent = Number.isFinite(value) && value >= 0
+    ? currency.format(Math.round(value * 5) / 100)
+    : "Informe um valor válido";
+});
+</script>
+</body>
+</html>
